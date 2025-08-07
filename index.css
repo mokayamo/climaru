@@ -1,0 +1,18 @@
+/* 基本スタイルファイル */
+/* Tailwind CSS はCDN経由で読み込まれ、カスタムカラーはindex.html内で設定済み */
+
+body {
+  font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif;
+}
+
+/* スムーズスクロール */
+html {
+  scroll-behavior: smooth;
+}
+
+/* 基本的なリセット */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
